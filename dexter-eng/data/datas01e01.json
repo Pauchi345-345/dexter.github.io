@@ -1,0 +1,208 @@
+{
+  "id": "s01e01",
+  "number": 1,
+  "title": "1 серия — Dexter",
+  "subtitle": "Майами, брызги крови, ночная охота и Кодекс Гарри",
+  "lessons": [
+    {
+      "id": "s01e01-l1",
+      "number": 1,
+      "title": "Ночь в Майами",
+      "description": "Открывающая сцена 1 серии: Декстер выходит на ночную охоту и вводит зрителя в тему анализа крови.",
+      "isFinal": false,
+      "words": [
+        {
+          "id": "w_tonight",
+          "en": "Tonight",
+          "transcription": "[təˈnaɪt]",
+          "ru": "сегодня ночью",
+          "context": "Знаковая фраза пилота перед выходом на охоту.",
+          "exampleEn": "Tonight's the night.",
+          "exampleRu": "Сегодня та самая ночь."
+        },
+        {
+          "id": "w_blood",
+          "en": "blood",
+          "transcription": "[blʌd]",
+          "ru": "кровь",
+          "context": "Основной материал работы Декстера в полиции Майами.",
+          "exampleEn": "I analyze blood spatter.",
+          "exampleRu": "Я анализирую брызги крови."
+        },
+        {
+          "id": "w_pattern",
+          "en": "pattern",
+          "transcription": "[ˈpætərn]",
+          "ru": "узор / закономерность",
+          "context": "Декстер читает форму капель, чтобы понять движение.",
+          "exampleEn": "Look at the pattern on the wall.",
+          "exampleRu": "Посмотри на узор на стене."
+        },
+        {
+          "id": "w_hunt",
+          "en": "hunt",
+          "transcription": "[hʌnt]",
+          "ru": "охота / охотиться",
+          "context": "Внутренний ритуал Декстера после смены.",
+          "exampleEn": "It is time to hunt.",
+          "exampleRu": "Пришло время охоты."
+        },
+        {
+          "id": "w_quiet",
+          "en": "quiet",
+          "transcription": "[ˈkwaɪət]",
+          "ru": "тихий / спокойно",
+          "context": "Ночной город и атмосфера перед действием.",
+          "exampleEn": "Miami is quiet tonight.",
+          "exampleRu": "Сегодня ночью в Майами тихо."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "choice",
+          "wordId": "w_tonight",
+          "prompt": "Как переводится «Tonight»?",
+          "options": ["сегодня ночью", "вчера утром", "завтра днём", "каждый год"],
+          "answer": "сегодня ночью"
+        },
+        {
+          "type": "reverse",
+          "wordId": "w_blood",
+          "prompt": "Выбери английский вариант для «кровь»",
+          "options": ["blood", "night", "pattern", "hunt"],
+          "answer": "blood"
+        },
+        {
+          "type": "fill",
+          "wordId": "w_pattern",
+          "prompt": "Контекст: «Look at the ___ on the wall.»",
+          "options": ["pattern", "blood", "tonight", "quiet"],
+          "answer": "pattern"
+        },
+        {
+          "type": "choice",
+          "wordId": "w_quiet",
+          "prompt": "Переведи «quiet»",
+          "options": ["тихий", "быстрый", "тёмный", "резкий"],
+          "answer": "тихий"
+        },
+        {
+          "type": "build",
+          "wordId": "w_hunt",
+          "prompt": "Собери фразу: «Пришло время охоты.»",
+          "tokens": ["It", "is", "time", "to", "hunt."],
+          "answer": ["It", "is", "time", "to", "hunt."]
+        }
+      ]
+    },
+    {
+      "id": "s01e01-l2",
+      "number": 2,
+      "title": "Работа в полиции",
+      "description": "Будни судмедэксперта: осмотр мест преступлений, сбор улик и разговоры с детективами.",
+      "isFinal": false,
+      "words": [
+        {
+          "id": "w_crime_scene",
+          "en": "crime scene",
+          "transcription": "[kraɪm siːn]",
+          "ru": "место преступления",
+          "context": "Точка вызова убойного отдела Майами.",
+          "exampleEn": "See you at the crime scene.",
+          "exampleRu": "Увидимся на месте преступления."
+        },
+        {
+          "id": "w_evidence",
+          "en": "evidence",
+          "transcription": "[ˈevɪdəns]",
+          "ru": "улики / доказательства",
+          "context": "То, что связывает жертву и убийцу.",
+          "exampleEn": "The evidence never lies.",
+          "exampleRu": "Улики никогда не лгут."
+        },
+        {
+          "id": "w_lab",
+          "en": "lab",
+          "transcription": "[læb]",
+          "ru": "лаборатория",
+          "context": "Рабочее место Декстера, где он проверяет пробы.",
+          "exampleEn": "I need to take this to the lab.",
+          "exampleRu": "Мне нужно отнести это в лабораторию."
+        },
+        {
+          "id": "w_killer",
+          "en": "killer",
+          "transcription": "[ˈkɪlər]",
+          "ru": "убийца",
+          "context": "Цель как полиции, так и самого Декстера.",
+          "exampleEn": "This killer leaves no prints.",
+          "exampleRu": "Этот убийца не оставляет отпечатков."
+        },
+        {
+          "id": "w_prints",
+          "en": "prints",
+          "transcription": "[prɪnts]",
+          "ru": "отпечатки",
+          "context": "Первое, что ищут криминалисты на месте.",
+          "exampleEn": "We found no prints.",
+          "exampleRu": "Мы не нашли отпечатков."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "choice",
+          "wordId": "w_crime_scene",
+          "prompt": "Переведи «crime scene»",
+          "options": ["место преступления", "ночная смена", "участок", "архив"],
+          "answer": "место преступления"
+        },
+        {
+          "type": "reverse",
+          "wordId": "w_evidence",
+          "prompt": "Как по-английски «улики / доказательства»?",
+          "options": ["evidence", "lab", "killer", "prints"],
+          "answer": "evidence"
+        },
+        {
+          "type": "fill",
+          "wordId": "w_lab",
+          "prompt": "Контекст: «I need to take this to the ___.»",
+          "options": ["lab", "killer", "evidence", "prints"],
+          "answer": "lab"
+        },
+        {
+          "type": "reverse",
+          "wordId": "w_prints",
+          "prompt": "Выбери английский вариант для «отпечатки»",
+          "options": ["prints", "blood", "scene", "lab"],
+          "answer": "prints"
+        },
+        {
+          "type": "build",
+          "wordId": "w_killer",
+          "prompt": "Собери фразу: «Этот убийца не оставляет отпечатков.»",
+          "tokens": ["This", "killer", "leaves", "no", "prints."],
+          "answer": ["This", "killer", "leaves", "no", "prints."]
+        }
+      ]
+    },
+    {
+      "id": "s01e01-l3",
+      "number": 3,
+      "title": "Тёмный попутчик",
+      "description": "Внутренний монолог Декстера: маска обычного человека и скрытая сущность.",
+      "isFinal": false,
+      "words": [
+        {
+          "id": "w_dark",
+          "en": "dark",
+          "transcription": "[dɑːrk]",
+          "ru": "тёмный",
+          "context": "Эпитет для скрытой стороны Декстера.",
+          "exampleEn": "My dark passenger is awake.",
+          "exampleRu": "Мой тёмный попутчик проснулся."
+        },
+        {
+          "id": "w_monster",
+          "en": "monster",
+          "transcription": "[ˈm
